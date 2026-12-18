@@ -1,0 +1,6 @@
+{
+  "name": "MDI Plus — Scroll-Driven Asthma Pump Showcase",
+  "description": "Interactive scroll-pinned 3D pMDI asthma inhaler showcase highlighting MDI Plus manufacturer benefits and carton spacer innovation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
